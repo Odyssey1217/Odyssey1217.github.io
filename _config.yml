@@ -41,7 +41,7 @@ author:
   orcid            : "https://orcid.org/my-orcid?orcid=0009-0008-0541-9755"
   semantic         : "https://www.semanticscholar.org/author/Weikang-Gu/2375299582"
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : # URL
   researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
@@ -57,7 +57,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
