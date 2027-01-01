@@ -361,3 +361,4 @@ compress_html:
   comments: ["<!-- ", " -->"]
   ignore:
     envs: development
+# Verify GitHub Actions deployment
