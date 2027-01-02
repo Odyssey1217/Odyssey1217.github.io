@@ -5,7 +5,9 @@ category: conferences
 authors: '<strong>Weikang Gu</strong>, Hongwei Lin, Xiaolu Chen, Xun Huang, Zhihong Liu, Chenglu Wen<sup><i class="far fa-envelope" aria-hidden="true"></i></sup>, Cheng Wang'
 overview: '/image/tmf.png'
 date: 2027-04-30
-venue: 'Fifteenth International Conference on Learning Representations (ICLR 2027, CCF-A)'
+venue: 'Fifteenth International Conference on Learning Representations'
+venue_short: 'ICLR 2027'
+venue_rank: 'CCF-A'
 paperurl: 'https://arxiv.org/abs/2612.41717'
 codeurl: 'https://github.com/Odyssey1217/TMF'
 ---
