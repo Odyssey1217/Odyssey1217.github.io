@@ -9,7 +9,7 @@ venue: 'Pattern Recognition'
 venue_short: 'PR 2026'
 venue_rank: 'CAS Rank Q1, Top, CCF-B, IF=9.1'
 paperurl: 'https://www.sciencedirect.com/science/article/pii/S0031320326011404'
-codeurl: 'https://github.com/gwk429/GPI-Net++'
+codeurl: 'https://github.com/gwk429/GPI-Net-plus'
 ---
 Accurate identification of high-quality correspondences is essential for feature-based point cloud registration. However, relying solely on single-match associations to generate correspondences often yields a sparse set of inliers, which undermines the effectiveness of feature learning and fails to provide sufficient support for accurate transformation matrix estimation, particularly in low-overlap scenarios. Therefore, we propose a novel Gestalt-inspired bidirectional Parallel Interaction Network with inlier candidate expansion (GPI-Net++). It significantly increases the density and diversity of potential inliers, thereby promoting more effective feature interaction. Specifically, we introduce an Inlier Candidate Expansion (ICE) strategy, which leverages mutual top-$k$ nearest neighbor matching to substantially improve inlier coverage in overlapping regions.
 To further refine the representation, an Orthogonal Integration (OI) strategy based on a projection mechanism is proposed to reduce redundancy and generate a compact and consistent structure from the candidate correspondences. 
