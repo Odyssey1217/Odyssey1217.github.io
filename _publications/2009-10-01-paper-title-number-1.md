@@ -2,6 +2,7 @@
 title: "Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection"
 collection: publications
 category: conferences
+permalink: /publication/tmf/
 authors: '<strong>Weikang Gu</strong>, Hongwei Lin, Xiaolu Chen, Xun Huang, Zhihong Liu, Chenglu Wen<sup><i class="far fa-envelope" aria-hidden="true"></i></sup>, Cheng Wang'
 overview: '/image/tmf.png'
 date: 2027-04-30
