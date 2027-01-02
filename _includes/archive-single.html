@@ -53,15 +53,25 @@
     {% endif %}
     
     {% include /components/citations.html
-        citation=post.citation
-        paperurl=post.paperurl
-        slidesurl=post.slidesurl
-        bibtexurl=post.bibtexurl
-    %}    
-    {% if post.codeurl %}
-      <a href="{{ post.codeurl }}" target="_blank" rel="noopener noreferrer">
-        GitHub Code
-      </a>
+      citation=post.citation
+      slidesurl=post.slidesurl
+      bibtexurl=post.bibtexurl
+    %}
+    
+    {% if post.paperurl or post.codeurl %}
+    <div class="publication-links">
+      {% if post.paperurl %}
+        <a href="{{ post.paperurl }}" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-file-alt" aria-hidden="true"></i> Paper
+        </a>
+      {% endif %}
+    
+      {% if post.codeurl %}
+        <a href="{{ post.codeurl }}" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-github" aria-hidden="true"></i> Code
+        </a>
+      {% endif %}
+    </div>
     {% endif %}
   </article>
 </div>
