@@ -46,7 +46,7 @@ layout: default
             {% endif %}
           </div>
         
-          <p class="venue-full">{{ page.venue }}</p>
+          <p class="venue-full"><strong>{{ page.venue }}</strong></p>
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
