@@ -19,5 +19,8 @@ I welcome collaborations and discussions with fellow researchers.
 
 ## News
 
-- **2026.12: Our paper TMF (Adverse-Weather 3D Object Detection) is accepted to ICLR 2027 (CCF-A).**
+- **2026.12: Our paper TMF (Adverse-Weather 3D Object Detection) is accepted to ICLR 2027 (CCF-A, First Author).**
 - 2026.06. One journal paper was accepted to Pattern Recognition (CAS Rank Q1, Top, CCF-B, IF=9.1, First Author)
+- 2026.02. One paper was accepted to ISBI (Second Author)
+- 2025.09. One journal paper was accepted to Knowledge-Based Systems (CAS Rank Q1, Top, CCF-C, IF=8.0, First Author)
+- **2025.04: Our paper GPI-Net (Point Cloud Registration) is accepted to IJCAI 2025 (CCF-A, First Author).**
