@@ -2,6 +2,7 @@
 title: "G-GTNet: Gestalt-inspired graph transformer network for robust point cloud registration"
 collection: publications
 category: manuscripts
+permalink: /publication/g-gtnet/
 authors: '<strong>Weikang Gu</strong>, Mingyue Han, Li Xue, Jiaming Yu, Heng Dong, Changcai Yang, Riqing Chen, Lifang Wei<sup><i class="far fa-envelope" aria-hidden="true"></i></sup>'
 overview: '/image/ggtnet.png'
 date: 2025-11-04
