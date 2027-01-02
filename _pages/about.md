@@ -13,23 +13,10 @@ I welcome collaborations and discussions with fellow researchers.
 
 ## Research Interests
 
-- Research Direction 1
-- Research Direction 2
-- Research Direction 3
-
-## Education
-
-- **University Name**, Degree in Your Major, 20XX – Present
-
-## Research Experience
-
-- Research Project 1
-- Research Project 2
-
-## Selected Publications
-
-Coming soon.
+- Embodied Intelligence 
+- 3D Object Detection
+- Point Cloud Registration
 
 ## News
 
-- January 2027: Launched my personal academic website.
+- 2026.12.17: Our paper TMF is accepted to ICLR 2027 (CCF-A).
