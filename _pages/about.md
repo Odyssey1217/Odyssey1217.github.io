@@ -19,4 +19,4 @@ I welcome collaborations and discussions with fellow researchers.
 
 ## News
 
-- 2026.12.17: Our paper TMF is accepted to ICLR 2027 (CCF-A).
+- 2026.12.17: Our paper TMF (Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection) is accepted to ICLR 2027 (CCF-A).
