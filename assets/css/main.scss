@@ -97,8 +97,26 @@
 }
 
 .publication-venue {
-    font-style: normal;
-    font-weight: 600;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 4px;
     font-size: 0.9em;
+    font-weight: 600;
+}
+
+.venue-short {
+    color: #39769e;
+}
+
+.venue-rank {
+    color: #a36440;
+}
+
+.venue-full {
+    font-size: 0.85em;
+    font-style: normal;
+    font-weight: normal;
     margin-bottom: 12px;
 }
