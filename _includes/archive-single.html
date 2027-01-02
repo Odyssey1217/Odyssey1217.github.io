@@ -58,6 +58,10 @@
         slidesurl=post.slidesurl
         bibtexurl=post.bibtexurl
     %}    
-
+    {% if post.codeurl %}
+      <a href="{{ post.codeurl }}" target="_blank" rel="noopener noreferrer">
+        GitHub Code
+      </a>
+    {% endif %}
   </article>
 </div>
