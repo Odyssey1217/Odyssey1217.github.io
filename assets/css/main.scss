@@ -120,3 +120,8 @@
     font-weight: 700;
     margin-bottom: 12px;
 }
+
+.page__footer {
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
