@@ -4,7 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/openeeg/
 authors: 'Li Xue, <strong>Weikang Gu</strong>, Jiaming Yu, Xuemei Qiu, Tao Wu, Lifang Wei<sup><i class="far fa-envelope" aria-hidden="true"></i></sup>'
-overview: '/image/gpinet.png'
+overview: '/image/openeeg.png'
 date: 2026-04-11
 venue: 'IEEE 23rd International Symposium on Biomedical Imaging'
 venue_short: ' ISBI 2026'
