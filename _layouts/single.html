@@ -66,9 +66,15 @@ layout: default
             {% endif %}
         
             {% if page.codeurl %}
-              <a href="{{ page.codeurl }}" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i> Code
-              </a>
+              {% if page.codeurl == 'coming-soon' %}
+                <a href="#" onclick="alert('Code coming soon!'); return false;">
+                  <i class="fab fa-github"></i> Code
+                </a>
+              {% else %}
+                <a href="{{ page.codeurl }}" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i> Code
+                </a>
+              {% endif %}
             {% endif %}
           </div>
         
