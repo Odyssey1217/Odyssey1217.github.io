@@ -6,8 +6,7 @@ excerpt: 'Robust 3D object detection under adverse weather conditions is critica
  gain of 6.49% over the original L4DR in adverse weather.'
 date: 2027-04-30
 venue: 'Fifteenth International Conference on Learning Representations (ICLR 2027, CCF-A)'
-slidesurl: '[https://academicpages.github.io/files/slides1.pdf](https://arxiv.org/abs/2612.41717)'
-bibtexurl: 'https://academicpages.github.io/files/bibtex1.bib'
+slidesurl: 'https://arxiv.org/abs/2612.41717'
 citation: '@misc{tmf,
       title={Reliability-Aware Temporal Multimodal Fusion of LiDAR and 4D Radar for Adverse-Weather 3D Object Detection}, 
       author={<strong>Weikang Gu</strong>, Hongwei Lin, Xiaolu Chen, Xun Huang, Zhihong Liu, Chenglu Wen, and Cheng Wang},
