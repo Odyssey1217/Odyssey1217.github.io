@@ -1,14 +1,15 @@
 ---
-title: "Paper Title Number 3"
+title: "GPI-Net++: Gestalt-inspired bidirectional Parallel Interaction Network with inlier candidate expansion for robust point cloud registration"
 collection: publications
 category: manuscripts
-permalink: /publication/2015-10-01-paper-title-number-3
-excerpt: 'This paper is about the number 3. The number 4 is left for future work.'
-date: 2015-10-01
-venue: 'Journal 1'
-slidesurl: 'https://academicpages.github.io/files/slides3.pdf'
-paperurl: 'https://academicpages.github.io/files/paper3.pdf'
-citation: 'Your Name, You. (2015). &quot;Paper Title Number 3.&quot; <i>Journal 1</i>. 1(3).'
+authors: '<strong>Weikang Gu</strong>, Hongwei Lin, Xiaolu Chen, Xun Huang, Zhihong Liu, Chenglu Wen<sup><i class="far fa-envelope" aria-hidden="true"></i></sup>, Cheng Wang'
+overview: '/image/tmf.png'
+date: 2027-04-30
+venue: 'The Fifteenth International Conference on Learning Representations'
+venue_short: 'ICLR 2027'
+venue_rank: 'CCF-A'
+paperurl: 'https://arxiv.org/abs/2612.41717'
+codeurl: 'https://github.com/Odyssey1217/TMF'
 ---
-
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
+Robust 3D object detection under adverse weather conditions is critical for safe autonomous driving. Weather-robust 4D Radar can effectively mitigate challenges such as the loss of foreground points that occur with LiDAR under adverse weather conditions. Nevertheless, 4D Radar suffers from limitations such as low resolution, which makes LiDAR and 4D Radar fusion still struggle to fully observe targets under adverse weather conditions in individual frames. To address the limitations of individual observations, this work presents the first multi-frame temporal information fusion for LiDAR-4D Radar 3D object detection in adverse weather. However, multi-frame temporal fusion of LiDAR and 4D Radar in adverse weather faces two key challenges: the accumulation of temporal noises and unreliable historical observations. Consequently, naive temporal fusion of LiDAR and 4D Radar brings little or no gain and can even underperform the single-frame baseline. To address these challenges, we propose TMF, a multi-frame temporal fusion framework for adverse-weather 3D object detection. First, instead of treating all frames as equally valid evidence, the Temporal Radar Denoising (TRD) block performs reliability-aware temporal reweighting, discounting clutter at aggregation time so that noise no longer accumulates across frames. Subsequently, the Radar-Guided Temporal Compensation (RGTC) block performs sparsity-guided cross-modal retrieval, querying historical LiDAR features where 4D Radar reveals missing observations, and the Degradation-aware Gated Prior Fusion (DGPF) block gates the retrieved features against the current frame to focus on the important information. Extensive experiments on the K-Radar dataset demonstrate the effectiveness of TMF under adverse weather conditions, achieving an average 
+gain of 6.49% over the original L4DR in adverse weather.
