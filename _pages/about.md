@@ -19,4 +19,5 @@ I welcome collaborations and discussions with fellow researchers.
 
 ## News
 
-- 2026.12.17: Our paper TMF (Adverse-Weather 3D Object Detection) is accepted to ICLR 2027 (CCF-A).
+- 2026.12: Our paper TMF (Adverse-Weather 3D Object Detection) is accepted to ICLR 2027 (CCF-A).
+- 2026.06. One journal paper was accepted to Pattern Recognition (CAS Rank Q1, Top, CCF-B, IF=9.1, First Author)
