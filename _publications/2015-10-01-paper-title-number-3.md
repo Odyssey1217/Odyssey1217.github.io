@@ -2,6 +2,7 @@
 title: "GPI-Net++: Gestalt-inspired bidirectional Parallel Interaction Network with inlier candidate expansion for robust point cloud registration"
 collection: publications
 category: manuscripts
+permalink: /publication/gpinet++/
 authors: '<strong>Weikang Gu</strong>, Mingyue Han, Li Xue, Heng Dong, Changcai Yang, Riqing Chen, Lifang Wei<sup><i class="far fa-envelope" aria-hidden="true"></i></sup>'
 overview: '/image/gpinet1.png'
 date: 2026-12-31
