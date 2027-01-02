@@ -11,6 +11,14 @@ I am a Ph.D. student at Xiamen University (since Fall 2026), working in the ASC 
 
 I welcome collaborations and discussions with fellow researchers.
 
+## Lab
+
+- spAtial Sensing and Computing
+  
+- Fujian Key Laboratory of Urban Intelligent Sensing and Computing
+
+- Key Laboratory of Multimedia Trusted Perception and Efficient Computing, Ministry of Education of China
+
 ## Research Interests
 
 - Embodied Intelligence 
