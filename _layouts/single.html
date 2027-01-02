@@ -36,6 +36,17 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' and page.venue %}
+          <div class="publication-venue">
+            {% if page.venue_short %}
+              <span class="venue-short">{{ page.venue_short }}</span>
+            {% endif %}
+            {% if page.venue_rank %}
+              <span class="venue-rank">{{ page.venue_rank }}</span>
+            {% endif %}
+          </div>
+        
+          <p class="venue-full">{{ page.venue }}</p>
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
