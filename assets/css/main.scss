@@ -82,3 +82,16 @@
     align-items: center;
     gap: 20px;
 }
+
+.publication-note {
+    font-size: 0.8em;
+    opacity: 0.75;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.publication-authors sup {
+    margin-left: 3px;
+    font-size: 0.75em;
+    color: #52adc8;
+}
