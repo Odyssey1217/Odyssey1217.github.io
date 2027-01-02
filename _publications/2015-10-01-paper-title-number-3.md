@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 authors: '<strong>Weikang Gu</strong>, Mingyue Han, Li Xue, Heng Dong, Changcai Yang, Riqing Chen, Lifang Wei<sup><i class="far fa-envelope" aria-hidden="true"></i></sup>'
 overview: '/image/gpinet1.png'
-date: 2026-06-01
+date: 2026-12-31
 venue: 'Pattern Recognition'
 venue_short: 'PR 2026'
 venue_rank: 'CAS Rank Q1, Top, CCF-B, IF=9.1'
