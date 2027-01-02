@@ -1,3 +1,20 @@
 <div class="page__footer-copyright">
   &copy; {{ site.time | date: '%Y' }} Weikang Gu
 </div>
+
+<script>
+  function updateFooter() {
+    const footer = document.querySelector('.page__footer');
+    const atBottom =
+      window.scrollY + window.innerHeight >=
+      document.documentElement.scrollHeight - 5;
+
+    if (footer) {
+      footer.style.opacity = atBottom ? '1' : '0';
+    }
+  }
+
+  window.addEventListener('scroll', updateFooter);
+  window.addEventListener('resize', updateFooter);
+  window.addEventListener('load', updateFooter);
+</script>
