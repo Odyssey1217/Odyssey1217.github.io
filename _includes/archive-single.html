@@ -77,9 +77,15 @@
       {% endif %}
     
       {% if post.codeurl %}
-        <a href="{{ post.codeurl }}" target="_blank" rel="noopener noreferrer">
-          <i class="fab fa-github" aria-hidden="true"></i> Code
-        </a>
+        {% if post.codeurl == 'coming-soon' %}
+          <a href="#" onclick="alert('Code coming soon!'); return false;">
+            <i class="fab fa-github"></i> Code
+          </a>
+        {% else %}
+          <a href="{{ post.codeurl }}" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i> Code
+          </a>
+        {% endif %}
       {% endif %}
     </div>
     {% endif %}
