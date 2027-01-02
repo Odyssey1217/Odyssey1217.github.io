@@ -7,8 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a student at [University Name], majoring in [Your Major].
-My research interests include [Research Areas].
+I am a Ph.D. student at Xiamen University (since Fall 2026), working in the ASC Lab under the supervision of Professor Chenglu Wen. During my graduate studies, I was advised by Professors Lifang Wei. I am from Fuzhou, Fujian Province.
+
+I welcome collaborations and discussions with fellow researchers.
 
 ## Research Interests
 
