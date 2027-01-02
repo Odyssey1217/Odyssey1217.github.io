@@ -125,3 +125,15 @@
     opacity: 0;
     transition: opacity 0.25s ease;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
+#about-me,
+#lab,
+#research-interests,
+#news,
+#peer-review {
+    scroll-margin-top: 90px;
+}
