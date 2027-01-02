@@ -57,7 +57,23 @@ layout: default
 
       <section class="page__content" itemprop="text">
         {% if page.collection == 'publications' %}
+        
+          <div class="publication-links">
+            {% if page.paperurl %}
+              <a href="{{ page.paperurl }}" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-file-alt"></i> Paper
+              </a>
+            {% endif %}
+        
+            {% if page.codeurl %}
+              <a href="{{ page.codeurl }}" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-github"></i> Code
+              </a>
+            {% endif %}
+          </div>
+        
           <h2>Abstract</h2>
+        
         {% endif %}
       
         {{ content }}
