@@ -13,9 +13,9 @@ I welcome collaborations and discussions with fellow researchers.
 
 ## Lab
 
-- spAtial Sensing and Computing
+- spAtial Sensing and Computing (ASC Lab)
   
-- Fujian Key Laboratory of Urban Intelligent Sensing and Computing
+- Fujian Key Laboratory of Urban Intelligent Sensing and Computing (UISC Lab)
 
 - Key Laboratory of Multimedia Trusted Perception and Efficient Computing, Ministry of Education of China
 
