@@ -32,3 +32,8 @@ I welcome collaborations and discussions with fellow researchers.
 - 2026.02. One paper was accepted to ISBI (Second Author)
 - 2025.09. One journal paper was accepted to Knowledge-Based Systems (CAS Rank Q1, Top, CCF-C, IF=8.0, First Author)
 - **2025.04: Our paper GPI-Net (Point Cloud Registration) is accepted to IJCAI 2025 (CCF-A, First Author).**
+
+## Peer review
+
+- IEEE Transactions on Industrial Electronics
+- IEEE Transactions on Image Processing
