@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. student at Xiamen University (since Fall 2026), working in the ASC Lab under the supervision of Professor Chenglu Wen. During my graduate studies, I was advised by Professors Lifang Wei. I am from Fuzhou, Fujian Province.
+I am a Ph.D. student at Xiamen University (since Fall 2026), working in the ASC Lab under the supervision of Professor [Chenglu Wen](https://informatics.xmu.edu.cn/info/1033/161291.htm). During my graduate studies, I was advised by Professors [Lifang Wei](https://xxxy.fafu.edu.cn/d3/b8/c2743a381880/page.htm). I am from Fuzhou, Fujian Province.
 
 I welcome collaborations and discussions with fellow researchers.
 
