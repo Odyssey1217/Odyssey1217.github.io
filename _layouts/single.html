@@ -45,7 +45,18 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+        {% if page.collection == 'publications' %}
+          <h2>Abstract</h2>
+        {% endif %}
+      
         {{ content }}
+      
+        {% if page.collection == 'publications' and page.overview %}
+          <h2>Overview</h2>
+          <img src="{{ page.overview | relative_url }}"
+               alt="Method Overview"
+               style="width: 100%; height: auto;">
+        {% endif %}
 
         {% include /components/citations.html
             citation=page.citation
