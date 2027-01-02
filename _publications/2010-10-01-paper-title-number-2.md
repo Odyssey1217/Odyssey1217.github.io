@@ -2,6 +2,7 @@
 title: "GPI-Net: Gestalt-Guided Parallel Interaction Network via Orthogonal Geometric Consistency for Robust Point Cloud Registration"
 collection: publications
 category: conferences
+permalink: /publication/gpinet/
 authors: '<strong>Weikang Gu</strong>, Mingyue Han, Li Xue, Heng Dong, Changcai Yang, Riqing Chen, Lifang Wei<sup><i class="far fa-envelope" aria-hidden="true"></i></sup>'
 overview: '/image/gpinet.png'
 date: 2025-08-31
