@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 authors: '<strong>Weikang Gu</strong>, Mingyue Han, Li Xue, Jiaming Yu, Heng Dong, Changcai Yang, Riqing Chen, Lifang Wei<sup><i class="far fa-envelope" aria-hidden="true"></i></sup>'
 overview: '/image/ggtnet.png'
-date: 2025-09-01
+date: 2025-11-04
 venue: 'Knowledge-Based Systems'
 venue_short: 'KBS 2025'
 venue_rank: 'CAS Rank Q1, Top, CCF-C, IF=8.0'
